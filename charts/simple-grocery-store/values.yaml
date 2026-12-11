@@ -2,7 +2,7 @@
 
 # Global settings
 global:
-  imageRegistry: ""
+  imageRegistry: "acr4occ4255au.azurecr.io/"
 
 # Product service configuration
 productService:
